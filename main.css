@@ -3,3 +3,26 @@ html {
 }
 
 /* Add more CSS here! */
+
+h3 {
+    font-size: 30px;
+}
+
+#main-title {
+    font-size: 50px;
+}
+
+.ingredients, h3 {
+    color: purple;
+}
+
+.steps {
+    color: blue;
+}
+
+div {
+    border: 1px solid black;
+    padding: 15px;
+    padding-top: 20px;
+    margin: 20px;
+}
